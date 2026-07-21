@@ -21,7 +21,7 @@ test('Testar o teste', async ({ page }) => {
     await page.getByRole('textbox', { name: 'Senha' }).click();
     await page.getByRole('textbox', { name: 'Senha' }).fill(process.env.QA_PASSWORD!);
     await page.getByRole('button', { name: 'Entrar' }).click();
-    await expect(page.getByText('Dashboardxx')).toBeVisible();
+    await expect(page.getByText('Dashboaaa')).toBeVisible();
 });
 
 test('Senha errada', async ({ page }) => {
